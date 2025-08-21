@@ -1,0 +1,279 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    width: auto;
+    background-color: #FFF1E0;
+}
+
+.icon-header {
+    width: 130px;
+    height: 130px;
+}
+
+#header {
+    background-color: #051F20;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3%;
+    z-index: 10000;
+    top: 0;
+}
+
+.nav a{
+    font-family: Arial;
+    text-decoration: none;
+    color: #F3E9DD;
+    font-size: 1.3rem;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.nav {
+    display: flex;
+    gap: 20%;
+}
+
+a:hover{
+    color: #A66848;
+}
+
+#main {
+    display: flex;
+    height: 100vh;
+    background: url(imagens/home-img.png);
+    width: auto;
+    align-items: center;
+    
+}
+
+.title-main{
+    color: #845034;
+    font-size: 4rem;
+    margin-bottom: 10%;
+    transition: 0.3s ease;
+}
+
+.title-main:hover{
+    color: #a56441;
+    font-size: 4.5rem;
+    cursor: pointer;
+}
+
+.content-main {
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-button {
+    color: #F3E9DD;
+    cursor: pointer;
+    font-size: 1.5rem;
+    width: 200px;
+    padding: 25px;
+    border: none;
+    border-radius: 15px;
+    background-color: #051F20;
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background-color: #083131;
+    width: 225px;
+    padding: 30px;
+}
+
+#about {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    align-items: start;
+}
+
+.title-about {
+    margin-top: 5%;
+    font-size: 3rem;
+    display: flex;
+    color: #A66848;
+    margin-top: 5%;
+    margin-left: 5%;
+    transition: 0.3s ease;
+}
+
+.title-about:hover {
+    color: #a56441;
+    font-size: 3.5rem;
+}
+
+.history-about{
+    display: flex;
+    margin-top: 5%;
+    flex-direction: column;
+}
+
+.text-about{
+    margin-top: 2%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+#about p {
+    font-size: 1.7rem;
+    color: #051F20;
+    font-weight: bold;
+}
+
+#premios {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    align-items: start;
+    background-color: #051F20;
+    gap: 10%;
+}
+
+.title-premios{
+    margin-top: 5%;
+    margin-left: 5%;
+    color: #845034;
+    font-size: 3rem;
+    transition: 0.3s ease;
+}
+
+.title-premios:hover {
+    color: #a56441;
+    font-size: 3.5rem;
+}
+.divisão {
+    display: flex;
+    gap: 10%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.lista-premios {
+    margin-top: 5%;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+.title-premio {
+    color: #F3E9DD;
+    font-size: 1.8rem;
+}
+
+.lista-premios li {
+    margin-top: 5%;
+     color: #F3E9DD;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+#catalogo {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 5%;
+    height: 100vh;
+    margin-bottom: 10%;
+}
+
+.divisão-catalogo{
+    margin-top: 10%;
+    display: flex;
+    gap: 10%;
+}
+
+.catalogo-title {
+    color: #845034;
+    font-size: 4rem;
+}
+
+.catalogo-subtitle{
+    color: #845034;
+    font-size: 2rem;
+    margin-top: 3%;
+}
+
+.title-subtitle-catalogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#catalogo li {
+    list-style: none;
+}
+.variedades {
+    background-color: #E2D7CA;
+    padding: 3%;
+    height: auto;
+    margin-left: 10%;
+    border: none;
+    border-radius: 20px;
+    width: 50%;
+}
+
+.title-variedades {
+    color: #5B3A29;
+    display: flex;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.catalogo-variedade {
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.5rem;
+    color: #1D3F35;
+    font-weight: bold;
+}
+
+.premium {
+    background-color: #051F20;
+    padding: 3%;
+    height: auto;
+    margin-right: 10%;
+    border: none;
+    border-radius: 20px;
+    width: 50%;
+}
+
+.title-premium {
+    color: #80533B;
+    display: flex;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.catalogo-premium {
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.5rem;
+    color: #F3E9DD;
+    font-weight: bold;
+}
+
+.footer {
+    height: 10vh;
+    margin-top: 30%;
+}
